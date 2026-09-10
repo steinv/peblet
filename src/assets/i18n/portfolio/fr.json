@@ -5,9 +5,9 @@
     "infans": {
         "description": "Site Web en Angular pour Infans obstétrique. Fournir des services professionnels et gérer les business-flows internes."
     },
-    "phoneApp": {
-        "description": "Native app Android/iOS en Flutter pour utiliser Twilio numéro de téléphone virtuel pour Infans obstétrique."
-    },    
+    "dialcrest": {
+        "description": "Native app Android/iOS en Flutter pour utiliser Twilio numéro de téléphone virtuel."
+    },
     "myenergi": {
         "description": "Angular + Spring Native application pour surveiller la consommation d'électricité grâce à une installation Zappi."
     },
@@ -19,6 +19,9 @@
     },
     "contractiontimer": {
         "description": "Application Flutter pour suivre les contractions pendant l'accouchement. Disponible sur iOS et Android."
+    },
+    "uitpassdk": {
+        "description": "SDK TypeScript open-source pour se connecter à l'API UiTPAS de Publiq et à l'API Entry de Publiq."
     },
     "opensourcePrefix": "C'est open-source, jetez un oeil ",
     "opensourceLink": "ici",

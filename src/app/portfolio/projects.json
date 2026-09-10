@@ -1,12 +1,27 @@
 [
   {
+    "image": "../../assets/dialcrest.png",
+    "name": "Dialcrest",
+    "technology": ["Flutter", "Twilio SDK", "Firebase Serverless", "iOS", "Android"],
+    "description": "portfolio.dialcrest.description",
+    "website": "https://dialcrest.peblet.be",
+    "source": "https://github.com/steinv/dialcrest"
+  },
+  {
+    "image": "../../assets/uitpas.svg",
+    "name": "Publiq UiTPAS SDK (TypeScript)",
+    "technology": ["TypeScript", "Npm library", "UiTPAS", "API"],
+    "description": "portfolio.uitpassdk.description",
+    "website": "https://www.npmjs.com/package/@steinv/publiq-uitpas-sdk",
+    "source": "https://github.com/steinv/ts-uitpas-sdk"
+  },
+  {
     "image": "../../assets/pixel.webp",
     "name": "Speelweelde",
     "technology": ["Angular SSR", "Firebase Apphosting"],
     "description": "portfolio.speelweelde.description",
     "website": "https://speelweelde.be"
   },
-
   {
     "image": "../../assets/contraction-timer-app.webp",
     "name": "Contraction Timer App",
@@ -33,19 +48,6 @@
       "Cloud functions"
     ],
     "description": "portfolio.bump2bee.description"
-  },
-  {
-    "image": "../../assets/flutter.png",
-    "name": "Flutter Phone App",
-    "technology": [
-      "Flutter",
-      "Firebase",
-      "Firebase Cloud Messaging",
-      "Twilio",
-      "Cloud functions"
-    ],
-    "description": "portfolio.phoneApp.description",
-    "source": "https://github.com/steinv/infans_phone"
   },
   {
     "image": "../../assets/logo-infans.png",

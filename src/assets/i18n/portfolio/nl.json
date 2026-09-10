@@ -11,8 +11,8 @@
   "infans": {
     "description": "Angular website voor Infans vroedvrouwenpraktijk. Aanbieden van professionele services en managen van interne business-flows."
   },
-  "phoneApp": {
-    "description": "Native app Android/iOS in Flutter om een virtueel telefoonnummer van Twilio te gebruiken in de Infans vroedvrouwenpraktijk."
+  "dialcrest": {
+    "description": "Native app Android/iOS in Flutter om een virtueel telefoonnummer van Twilio te gebruiken."
   },
   "myenergi": {
     "description": "Angular + Spring Native applicatie om elektriciteitsverbruik te monitoren aan de hand van een Zappi installatie."
@@ -25,6 +25,9 @@
   },
   "contractiontimer": {
     "description": "Flutter applicatie om weeën te volgen tijdens de bevalling. Beschikbaar op iOS en Android."
+  },
+  "uitpassdk": {
+    "description": "Open-source TypeScript SDK om te verbinden met de Publiq UiTPAS API en Publiq Entry API."
   },
   "opensourcePrefix": "Dit project is open-source, kijk ",
   "opensourceLink": "hier",
